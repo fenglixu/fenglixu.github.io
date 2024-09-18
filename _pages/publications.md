@@ -11,6 +11,8 @@ author_profile: true
 ### Featured Publications 
 (* equal contribution, † corresponding author)
 
+- Chang Liu\*, **Fengli Xu**\*, Chen Gao, Zhaocheng Wang, Yong Li, and Jianxi Gao. **Deep learning resilience inference for complex networked systems.** To appear in *Nature Communications*.
+- **Fengli Xu**, Qi Wang, Esteban Moro, Lin Chen, Arianna Salazar Miranda, Marta C. Gonzalez, Michele Tizzoni, Chaoming Song, Carlo Ratti, Luis Bettencourt, Yong Li, and James Evans. **Mobility Behaviour Data Quantifies Experienced Inequalities in Urban Space**. To appear in *Nature Human Behaviour*.
 - **Fengli Xu**, Lingfei Wu, James Evans. **Flat Teams Drive Scientific Innovation.** *Proceedings of the National Academy of Sciences (PNAS)*, 119.23 (2022): e2200927119.  [PDF](/papers/2022_pnas_flat.pdf) [Link](https://www.pnas.org/doi/10.1073/pnas.2200927119)
 - Lin Chen\*, **Fengli Xu**\*, Zhenyu Han, Kun Tang, Pan Hui, James Evans, Yong Li. **Strategic COVID-19 vaccine distribution can simultaneously elevate social utility and equity.** *Nature Human Behaviour* (2022): 1-12.  (\*: equal contributions) [PDF](/papers/2022_nhb_strategic.pdf) [Link](https://www.nature.com/articles/s41562-022-01429-0)
 - **Fengli Xu**, Yong Li, Depeng Jin, Jianhua Lu, Chaoming Song. **Emergence of Urban Growth Patterns from Human Mobility Behavior.** *Nature Computational Science*, 1.12 (2021): 791-800. [PDF](/papers/2021_ncs_emergence.pdf) [Link](https://www.nature.com/articles/s43588-021-00160-6) [Code](https://github.com/tsinghua-fib-lab/Collective-Mobility-Model)
@@ -18,6 +20,7 @@ author_profile: true
 
 
 ### Journal Publications
+- Baining Zhao, Xuzhe Wang, Tianyu Zhang, Rongye Shi, **Fengli Xu**, et al. **Estimating and modeling spontaneous mobility changes during the COVID-19 pandemic without stay-at-home orders.** *Nature Humanities and Social Sciences Communications*, 2024. [Link](https://doi.org/10.1057/s41599-024-03068-4)
 - Yunke Zhang, Tong Li, Yuan Yuan, **Fengli Xu**, et al. **Demand-Driven Urban Facility Visit Prediction.** *ACM Transactions on Intelligent Systems and Technology (TIST)*, 2024. [Link](https://dl.acm.org/doi/full/10.1145/3625233)
 - Yunke Zhang, **Fengli Xu***, Lin Chen, et al. **Counterfactual mobility network embedding reveals prevalent accessibility gaps in U.S. cities.** *Nature Humanities and Social Sciences Communications*, 2024. [Link](https://www.nature.com/articles/s41599-023-02570-5)
 - Tong Xia, Yong Li, Yunhan Qi, Jie Feng, **Fengli Xu**, et al. **History-enhanced and Uncertainty-aware Trajectory Recovery via Attentive Neural Network.** *ACM Transactions on Knowledge Discovery from Data (TKDD)*, 2023. [Link](https://dl.acm.org/doi/full/10.1145/3615660)
@@ -38,7 +41,8 @@ author_profile: true
 - Yong Li, **Fengli Xu.** **Trace-driven analysis for location-dependent pricing in mobile cellular networks.** *IEEE Network*, 30.2 (2016): 40-45. [Link](https://ieeexplore.ieee.org/abstract/document/7437023?casa_token=qEwoeCBmq3IAAAAA:_OegQY3ejVNiTgFBBPYiQWf8gKFXeTN0PdsBvpebOjLwX7KE1W6VvBSscEhvtmfH7ir3N3V2)
 
 ### Conference Publications
-
+- Lin Chen, **Fengli Xu**†, et al. **Large Language Model-driven Meta-structure Discovery in Heterogeneous Information Network**. *Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (SIGKDD)*, (2024) 307-318. [Link](https://doi.org/10.1145/3637528.3671965)
+- Chen Gao, **Fengli Xu**, et al. **Simulating Human Society with Large Language Model Agents: City, Social Media, and Economic System.** *Companion Proceedings of the ACM on Web Conference 2024*, (2024) 1290-1293. [Link](https://doi.org/10.1145/3589335.3641253)
 - Lin Chen, **Fengli Xu**†, P Hui, et al. **Getting Back on Track: Understanding COVID-19 Impact on
 Urban Mobility and Segregation with Location Service Data.** *International AAAI Conference on Web and Social Media (ICWSM)*, 17 (2023): 126-136. [Link](https://ojs.aaai.org/index.php/ICWSM/article/view/22132)
 - Q. Hao, W. Huang, **Fengli Xu**, et al. **Reinforcement Learning Enhances the Experts: Large-scale COVID-19 Vaccine Allocation with Multi-factor Contact Network.** *ACM SIGKDD Conference on Knowledge Discovery and Data Mining (SIGKDD)*, (2022): 4684-4694. [Link](https://dl.acm.org/doi/abs/10.1145/3534678.3542679)
