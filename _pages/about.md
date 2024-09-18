@@ -8,14 +8,14 @@ redirect_from:
   - /about.html
 ---
 
-I am currently an Assistant Professor at the Department of Electronic Engineering at Tsinghua University. My research explores the interdisciplinary realms of *Artificial Intelligence*, *Data Science*, *Social Computing* and *Urban Science*, aiming to develop scientific methods and algorithmic tools to address the long-standing puzzles in the complex networks arising from human dynamics and social interactions. Recently, I am particularly interested in the emergence of role-playing and commonsense reasoning capabilities in Large Language Models (LLMs). My latest research focuses on creating autonomous LLM agents, which is capable of learning from the interactions with environment, simulating realistic human behavior, and revealing the collective dynamics of societies. 
+I am currently an Assistant Professor at the Department of Electronic Engineering at Tsinghua University. My research explores the interdisciplinary realms of *Artificial Intelligence*, *Data Science*, *Social Computing* and *Urban Science*, aiming to develop scientific methods and algorithmic tools to address the long-standing puzzles in the complex networks arising from human dynamics and social interactions. Recently, I am particularly interested in the emergence of role-playing and commonsense reasoning capabilities in Large Language Models (LLMs). My latest research focuses on creating autonomous LLM agents, which are capable of learning from the interactions with the environment, simulating realistic human behavior, and revealing the collective dynamics of societies. 
 
 Before my current position, I was a postdoctoral scholar at the University of Chicago. I obtained my Ph.D. in Electronic Engineering from Tsinghua University in 2020.
 
-## Prospective Students:
+## Prospective Students
 Our lab has several open research positions for prospective graduate students (Ph.D./Master programs) and undergraduate research interns. We are looking for self-motivated students to work together on various exciting data science projects. If you are interested, please drop me an email with your CV. 
 
-## Recent News
+## News
 - \[09/2024\] Paper accepted to **Nature Communications**: Deep learning resilience inference for complex networked systems.
 - \[09/2024\] Paper accepted to **Nature Human Behaviour**: Mobility Behaviour Data Quantifies Experienced Inequalities in Urban Space.
 - \[08/2024\] Paper published in **KDD'24**: [Large Language Model-driven Meta-structure Discovery in Heterogeneous Information Network](https://doi.org/10.1145/3637528.367196).
