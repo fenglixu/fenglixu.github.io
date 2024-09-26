@@ -16,6 +16,8 @@ Before my current position, I was a postdoctoral scholar at the University of Ch
 Our lab has several open research positions for prospective graduate students (Ph.D./Master programs) and undergraduate research interns. We are looking for self-motivated students to work together on various exciting data science projects. If you are interested, please drop me an email with your CV. 
 
 ## News
+- \[09/2024\] Paper accepted to **NeurIPS'24**: HLM-Cite: Hybrid LanguageModel Workflow for Text-based Scientific citation
+Prediction.
 - \[09/2024\] Paper accepted to **Nature Communications**: Deep learning resilience inference for complex networked systems.
 - \[09/2024\] Paper accepted to **Nature Human Behaviour**: Mobility Behaviour Data Quantifies Experienced Inequalities in Urban Space.
 - \[08/2024\] Paper published in **KDD'24**: [Large Language Model-driven Meta-structure Discovery in Heterogeneous Information Network](https://doi.org/10.1145/3637528.367196).
