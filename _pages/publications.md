@@ -11,7 +11,7 @@ author_profile: true
 ### Featured Publications 
 (* equal contribution, † corresponding author)
 
-- Chang Liu\*, **Fengli Xu**\*, Chen Gao, Zhaocheng Wang, Yong Li, and Jianxi Gao. **Deep learning resilience inference for complex networked systems.** To appear in *Nature Communications*.
+- Chang Liu\*, **Fengli Xu**\*, Chen Gao, Zhaocheng Wang, Yong Li, and Jianxi Gao. **Deep learning resilience inference for complex networked systems.** *Nature Communications*, 15, 9203 (2024). [Link](https://doi.org/10.1038/s41467-024-53303-4)
 - **Fengli Xu**, Qi Wang, Esteban Moro, Lin Chen, Arianna Salazar Miranda, Marta C. Gonzalez, Michele Tizzoni, Chaoming Song, Carlo Ratti, Luis Bettencourt, Yong Li, and James Evans. **Mobility Behaviour Data Quantifies Experienced Inequalities in Urban Space**. To appear in *Nature Human Behaviour*.
 - **Fengli Xu**, Lingfei Wu, James Evans. **Flat Teams Drive Scientific Innovation.** *Proceedings of the National Academy of Sciences (PNAS)*, 119.23 (2022): e2200927119.  [PDF](/papers/2022_pnas_flat.pdf) [Link](https://www.pnas.org/doi/10.1073/pnas.2200927119)
 - Lin Chen\*, **Fengli Xu**\*, Zhenyu Han, Kun Tang, Pan Hui, James Evans, Yong Li. **Strategic COVID-19 vaccine distribution can simultaneously elevate social utility and equity.** *Nature Human Behaviour* (2022): 1-12.  (\*: equal contributions) [PDF](/papers/2022_nhb_strategic.pdf) [Link](https://www.nature.com/articles/s41562-022-01429-0)
@@ -41,7 +41,10 @@ author_profile: true
 - Yong Li, **Fengli Xu.** **Trace-driven analysis for location-dependent pricing in mobile cellular networks.** *IEEE Network*, 30.2 (2016): 40-45. [Link](https://ieeexplore.ieee.org/abstract/document/7437023?casa_token=qEwoeCBmq3IAAAAA:_OegQY3ejVNiTgFBBPYiQWf8gKFXeTN0PdsBvpebOjLwX7KE1W6VvBSscEhvtmfH7ir3N3V2)
 
 ### Conference Publications
-- Lin Chen, **Fengli Xu**†, et al. **Large Language Model-driven Meta-structure Discovery in Heterogeneous Information Network**. *Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (SIGKDD)*, (2024) 307-318. [Link](https://doi.org/10.1145/3637528.3671965)
+- Chenyao Shao, Xinyuan Hu, Yutang Lin, **Fengli Xu**. **Division-of-Thoughts: Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents**. Accepted to *WWW'25*. [Preprint](https://arxiv.org/abs/2502.04392) [Code](https://github.com/tsinghua-fib-lab/DoT) [中文介绍](https://mp.weixin.qq.com/s/_DbDPBLlZRjCi1n6QLbrcg)
+- Yu Shang, Yu Li, Keyu Zhao, Likai Ma, Jiahe Liu, **Fengli Xu**, Yong Li. **Agentsquare: Automatic LLM Agent Search in Modular Design Space**. Accepted to *ICLR'25*. [Preprint](https://arxiv.org/pdf/2410.06153) [Platform](https://tsinghua-fib-lab.github.io/AgentSquare_website/) [Code](https://github.com/tsinghua-fib-lab/AgentSquare) [中文介绍](https://mp.weixin.qq.com/s/wQCTxRHRW4ZPK4qOFIKCSg)
+- Qianyue Hao, Jingyang Fan, **Fengli Xu**, Jian Yuan, Yong Li. **HLM-Cite: Hybrid Language Model Workflow for Text-based Scientific Citation Prediction**. *NeurIPS'24*. [Preprint](https://arxiv.org/abs/2410.09112) [Code](https://github.com/tsinghua-fib-lab/H-LM) [中文介绍](https://mp.weixin.qq.com/s/USIcqOLvQsC2yYqnPEtOcQ)
+- Lin Chen, **Fengli Xu**†, et al. **Large Language Model-driven Meta-structure Discovery in Heterogeneous Information Network**. *Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (SIGKDD)*, (2024) 307-318. [Link](https://doi.org/10.1145/3637528.3671965) [中文介绍](https://mp.weixin.qq.com/s/ltCf3I2O3-_KZhjWs7Vi9A)
 - Chen Gao, **Fengli Xu**, et al. **Simulating Human Society with Large Language Model Agents: City, Social Media, and Economic System.** *Companion Proceedings of the ACM on Web Conference 2024*, (2024) 1290-1293. [Link](https://doi.org/10.1145/3589335.3641253)
 - Lin Chen, **Fengli Xu**†, P Hui, et al. **Getting Back on Track: Understanding COVID-19 Impact on
 Urban Mobility and Segregation with Location Service Data.** *International AAAI Conference on Web and Social Media (ICWSM)*, 17 (2023): 126-136. [Link](https://ojs.aaai.org/index.php/ICWSM/article/view/22132)
