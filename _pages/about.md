@@ -16,10 +16,12 @@ Before my current position, I was a postdoctoral scholar at the University of Ch
 Our lab has several open research positions for prospective graduate students (Ph.D./Master programs) and undergraduate research interns. We are looking for self-motivated students to work together on various exciting data science projects. If you are interested, please drop me an email with your CV. 
 
 ## News
-- \[10/2024\] New [preprint](https://arxiv.org/abs/2410.06153) introducing **AgentSquare**, a framework for Modularized LLM Agent Search (MoLAS). Welcome to try out our [open platform](https://tsinghua-fib-lab.github.io/AgentSquare_website/)!
+- \[01/2025\] Paper accepted to **WWW'25**: [Division-of-Thoughts: Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents](https://arxiv.org/abs/2502.04392).
+- \[01/2025\] Paper accepted to **ICLR'25**: [Agentsquare: Automatic LLM Agent Search in Modular Design Space](https://arxiv.org/abs/2410.06153). Welcome to try out our [open platform](https://tsinghua-fib-lab.github.io/AgentSquare_website/)!
+- \[01/2025\] We are organizing the [AgentSociety Challenge](https://tsinghua-fib-lab.github.io/AgentSocietyChallenge/pages/overview.html) at **WWW'25**!
+- \[10/2024\] Paper published in **Nature Communications**: [Deep learning resilience inference for complex networked systems](https://www.nature.com/articles/s41467-024-53303-4).
 - \[09/2024\] Paper accepted to **NeurIPS'24**: HLM-Cite: Hybrid LanguageModel Workflow for Text-based Scientific citation
 Prediction.
-- \[09/2024\] Paper accepted to **Nature Communications**: Deep learning resilience inference for complex networked systems.
 - \[09/2024\] Paper accepted to **Nature Human Behaviour**: Mobility Behaviour Data Quantifies Experienced Inequalities in Urban Space.
 - \[08/2024\] Paper published in **KDD'24**: [Large Language Model-driven Meta-structure Discovery in Heterogeneous Information Network](https://doi.org/10.1145/3637528.367196).
 - \[08/2024\] We organized the second [Research Summit of Urban Science](https://fi.ee.tsinghua.edu.cn/RSUSHD2024/).
