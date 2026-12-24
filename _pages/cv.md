@@ -1,10 +1,10 @@
 ---
-layout: archive
-title: "CV"
+layout: fx
+title: Curriculum vitae · Fengli Xu
+excerpt: Fengli Xu, Associate Professor of Electronic Engineering at Tsinghua University. Autonomous research agents, science of science and social computing.
+section: cv
+lang: en
 permalink: /cv/
-author_profile: true
 redirect_from:
-  - /resume
+- /resume
 ---
-
-You can download my [CV](/CV.pdf) here (last updated on August 23, 2023).

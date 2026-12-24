@@ -1,0 +1,722 @@
+- year: 2026
+  papers:
+  - title: Reproducing and advancing frontier AI research with autonomous agents
+    authors: Chenyang Shao*, Yu Li*, Xinyang Liu*, Zhibin Chen, Ruotong Zhao, Anjie Xu, Qinglong Yang, Tianxing Li, Qingbin Zeng, Yi Fang, Sijian Ren, Guanyang Zeng, Hongyuan Su, Chang Liu, Zhiyu Chen, Wanjin Feng, Zaipeng Yang, Mingye Zou, Longfei Luo, Peijie Liu, Jingbo Xu, Yiheng Zhu, Mingyuan Meng, James Evans, Tao Qin, Tie-Yan Liu, Fengli Xu†, Yong Li†
+    venue: arXiv · 2604.05550
+    type: preprint
+    url: https://arxiv.org/abs/2604.05550
+    links:
+    - name: Project
+      href: https://tsinghua-fib-lab.github.io/AutoSOTA/
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/AutoSOTA
+    anchor: autosota
+  - title: Large language models for computational social science
+    authors: Fengli Xu, Chenyang Shao, Lin Chen, Qingbin Zeng, Zhilong Chen, Nicholas Sukiennik, Jingyi Wang, Chen Gao, Huandong Wang, Jianxun Lian, Qingguo Meng, Xing Xie, Yong Li, James Evans
+    venue: Nature Human Behaviour
+    type: journal
+    url: https://www.nature.com/articles/s41562-026-02539-9
+    anchor: nhb
+  - title: Artificial intelligence tools expand scientists’ impact but contract science’s focus
+    authors: Qianyue Hao, Fengli Xu†, Yong Li†, James Evans†
+    venue: Nature
+    type: journal
+    url: https://www.nature.com/articles/s41586-025-09922-y
+    links:
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/AI-Impacts-Science
+    - name: Commentary
+      href: https://www.nature.com/articles/d41586-025-04092-3
+    anchor: nat
+  - title: 'Ideation Arena: Evaluating LLM-driven Research Ideation with Battle-style Human Expert Annotation'
+    authors: Zhiyu Chen, Keyu Zhao, Jigao Fu, Dong Liang, Yanbiao Wu, Jiaoyang Li, Haidong Xue, Xinhua Zeng, Yuanyi Zhen, Fengli Xu, Yong Li
+    venue: EMNLP
+    type: conference
+    url: https://aclanthology.org/2026.emnlp-main.688/
+    anchor: idea
+  - title: 'SciNet: Evaluating AI Agents in Relation-Aware Scientific Literature Retrieval'
+    authors: Chenyang Shao, Fengli Xu, Yong Li
+    venue: ICML
+    type: conference
+    url: https://proceedings.mlr.press/v306/shao26h.html
+    links:
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/SciNet
+    anchor: sci
+  - title: 'AgentExpt: Automating AI Experiment Design with LLM-based Resource Retrieval Agent'
+    authors: Yu Li, Lehui Li, Lin Chen, Qingmin Liao, Fengli Xu, Yong Li
+    venue: ICML
+    type: conference
+    url: https://proceedings.mlr.press/v306/li26cb.html
+    anchor: exp
+  - title: 'LitReview Arena: Evaluating Literature Review Agents with Battle-style Peer Review Platform'
+    authors: Ruotong Zhao, Zhiyu Chen, Xurui Liu, Haidong Xue, Dong Liang, Jigao Fu, Wu Yanbiao, Yuanyi Zhen, Fengli Xu, Yong Li
+    venue: ICML
+    type: conference
+    url: https://proceedings.mlr.press/v306/zhao26e.html
+    links:
+    - name: Code
+      href: https://github.com/VanellopeAsher/LitReview-Arena
+    anchor: lit
+  - title: 'LiveFigure: Generating Editable Scientific Illustration with VLM Agents'
+    authors: Chenyang Shao, Jiahe Liu, Fengli Xu, Yong Li
+    venue: ICML
+    type: conference
+    url: https://proceedings.mlr.press/v306/shao26f.html
+    links:
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/LiveFigure
+    anchor: live
+  - title: Emergence of polarization in networks of large language model agents
+    authors: Jinghua Piao, Zhihong Lu, Chen Gao, Fengli Xu, Qinghua Hu, Fernando P. Santos, Yong Li, James Evans
+    venue: Nature Communications
+    type: journal
+    url: https://www.nature.com/articles/s41467-026-78228-y
+    links:
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/LLM_for_Polarization
+    anchor: polar
+  - title: Generative AI in urban science and practice
+    authors: Yunke Zhang*, Fengli Xu*, Qi R. Wang, Esteban Moro, Yang Yue, Huandong Wang, Bin Chen, Yu Liu, Dongping Fang, Peng Gong, Luís M. A. Bettencourt, Michael Batty, Yong Li
+    venue: Nature Cities
+    type: journal
+    url: https://doi.org/10.1038/s44284-026-00492-2
+    anchor: urban
+  - title: Towards a foundational platform for generative agents in simulated city environment
+    authors: Fengli Xu*, Jun Zhang*, Chen Gao*, Peijie Liu, Jie Feng, Yong Li
+    venue: PLOS Complex Systems
+    type: journal
+    url: https://doi.org/10.1371/journal.pcsy.0000093
+    anchor: plos
+  - title: AI agent behavioral science
+    authors: Lin Chen, Yunke Zhang, Jie Feng, Haoye Chai, Honglin Zhang, Bingbing Fan, Yibo Ma, Shiyuan Zhang, Nian Li, Tianhui Liu, Nicholas Sukiennik, Keyu Zhao, Yu Li, Ziyi Liu, Fengli Xu, Yong Li
+    venue: Humanities and Social Sciences Communications
+    type: journal
+    url: https://www.nature.com/articles/s41599-026-07316-7
+  - title: 'AgentSociety 2: An Integrated Research Environment for Executable Social Science'
+    authors: Jinghua Piao, Jun Zhang, Haoyu Huang, Keming Zhang, Jing Yi Wang, Xinran Zhao, Songwei Li, Boyuan Sun, Jiayi Chang, Fengli Xu, Chunyan Wang, Fang Zhang, Ke Rong, Jun Su, Tianguang Meng, Yi Liu, Qingguo Meng, Yu Wang, Yong Li
+    venue: arXiv · 2607.11895
+    type: preprint
+    url: https://arxiv.org/abs/2607.11895
+    anchor: agentsociety
+  - title: 'ScienceCritic: Empowering AI Review Systems with Non-objective Scientific Value Judgment'
+    authors: Yaowen Hu, Qingbin Zeng, Ke Liang, Yafei Huang, Jianye Ju, Fengli Xu, Xinwang Liu, Yong Li
+    venue: EMNLP
+    type: conference
+    url: https://fi.ee.tsinghua.edu.cn/public/publications/2979dc0c-a2ac-11f1-972f-766dfb7d03f3.pdf
+  - title: 'PersonaSteer: Dynamic Activation Steering for Personalized Multi-turn LLM Conversations'
+    authors: Sijian Ren, Qingbin Zeng, Bingqiao Gu, Fengli Xu, Yong Li
+    venue: Findings of EMNLP
+    type: conference
+    url: https://aclanthology.org/2026.findings-emnlp.1270/
+    links:
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/PersonaSteer
+  - title: Identifying Collective Intelligence Factor in LLM Agent Groups for Generalizable Multi-Agent System Design
+    authors: Zhilun Zhou, Zihan Liu, Jiahe Liu, Yihan Wang, Qingyu Shao, Fengli Xu, Depeng Jin, Yong Li
+    venue: Findings of ACL
+    type: conference
+    url: https://aclanthology.org/2026.findings-acl.624/
+  - title: Generating Realistic Human Mobility Data with Hybrid Large Language Model Agent
+    authors: Chenyang Shao, Bingbing Fan, Jingtao Ding, Yuan Yuan, Meng Wang, Fengli Xu
+    venue: KDD
+    type: conference
+    url: https://dl.acm.org/doi/10.1145/3770854.3785685
+    links:
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/CoPB
+    - name: PDF
+      href: https://fi.ee.tsinghua.edu.cn/public/publications/8f03b1f6-9d02-11f1-9110-ca1c4b4ad1f2.pdf
+  - title: Designing A Scalable LLM Agent Framework for Large-scale Urban Segregation Simulation
+    authors: Qingbin Zeng, Yuwei Yan, Zhiheng Zheng, Jingzhe Yuan, Jun Zhang, Jie Feng, Fengli Xu, James Evans, Yong Li
+    venue: KDD
+    type: conference
+    url: https://dl.acm.org/doi/10.1145/3770855.3818944
+    links:
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/OpenCity
+    - name: PDF
+      href: https://fi.ee.tsinghua.edu.cn/public/publications/b37a5d4c-9d01-11f1-9110-ca1c4b4ad1f2.pdf
+  - title: 'FingerTip 20K: A Benchmark for Proactive and Personalized Mobile LLM Agents'
+    authors: Qinglong Yang, Haoming Li, Haotian Zhao, Xiaokai Yan, Jingtao Ding, Fengli Xu, Yong Li
+    venue: ICLR
+    type: conference
+    url: https://openreview.net/forum?id=n3iFV0gLMc
+  - title: Reinforcement Learning Fine-Tuning Enhances Activation Intensity and Diversity in the Internal Circuitry of LLMs
+    authors: Honglin Zhang, Qianyue Hao, Fengli Xu, Yong Li
+    venue: ICLR
+    type: conference
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/67d1e25d35292dab646b58c0af77151a-Abstract-Conference.html
+    links:
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/llm_rl_probing_analysis
+    - name: arXiv
+      href: https://arxiv.org/abs/2509.21044
+  - title: 'Invisible Walls in Cities: Designing LLM Agent to Predict Urban Segregation Experience with Social Media Content'
+    authors: Bingbing Fan*, Lin Chen*, Songwei Li, Jian Yuan, Fengli Xu, Pan Hui and Yong Li
+    venue: WWW
+    type: conference
+    url: https://doi.org/10.1145/3774904.3793020
+    links:
+    - name: arXiv
+      href: https://arxiv.org/abs/2503.04773
+  - title: 'Route-and-Reason: Energy-Efficient Scaling of LLM Reasoning via Reinforced Model Routing'
+    authors: Chenyang Shao*, Xinyang Liu*, Yutang Lin, Fengli Xu, Yong Li
+    venue: WWW
+    type: conference
+    url: https://doi.org/10.1145/3774904.3793038
+    links:
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/R2-Reasoner
+    - name: arXiv
+      href: https://arxiv.org/abs/2506.05901
+  - title: 'TravelReasoner: Leveraging Large Reasoning Models to Address Mobility Data Gap'
+    authors: Peijie Liu, Fengli Xu, Yong Li
+    venue: WWW
+    type: conference
+    url: https://dl.acm.org/doi/10.1145/3774904.3793054
+    links:
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/TravelReasoner
+    - name: PDF
+      href: https://fi.ee.tsinghua.edu.cn/public/publications/a4fd18ce-ffd4-11f0-b382-2aaffa21d846.pdf
+  - title: 'AgentSwift: Efficient LLM Agent Design via Value-guided Hierarchical Search'
+    authors: Yu Li, Lehui Li, Zhihao Wu, Qingmin Liao, Jianye Hao, Kun Shao, Fengli Xu
+    venue: AAAI
+    type: conference
+    url: https://doi.org/10.1609/aaai.v40i38.40453
+    links:
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/AgentSwift
+    - name: arXiv
+      href: https://arxiv.org/abs/2506.06017
+  - title: 'ResMAS: Resilience Optimization in LLM-based Multi-agent Systems'
+    authors: Zhilun Zhou, Zihan Liu, Jiahe Liu, Qingyu Shao, Yihan Wang, Kun Shao, Depeng Jin, Fengli Xu
+    venue: AAAI
+    type: conference
+    url: https://doi.org/10.1609/aaai.v40i41.40824
+    links:
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/ResMAS
+    - name: arXiv
+      href: https://arxiv.org/abs/2601.04694
+  - title: A Survey on LLMs from a Human-Centric Perspective
+    authors: Jing Yi Wang, Nicholas Sukiennik, Tong Li, Weikang Su, Qianyue Hao, Zihan Huang, Jingbo Xu, Fengli Xu, Yong Li
+    venue: ACM Computing Surveys
+    type: journal
+    url: https://doi.org/10.1145/3859364
+  - title: 'From Metaphor to Model: A Complex-Systems Framework for Urban Organism'
+    authors: Yuming Lin, Zhilun Zhou, Yu Zheng, Huandong Wang, Jingtao Ding, Fengli Xu, et al.
+    venue: Journal of Geo-Information Science
+    type: journal
+    url: https://doi.org/10.12082/dqxxkx.2026.250458
+  - title: 'AgentSociety: Large-scale simulation of LLM-driven generative agents advances understanding of human behaviors and society'
+    authors: Jinghua Piao, Yuwei Yan, Jun Zhang, Nian Li, Junbo Yan, Xiaochong Lan, Zhihong Lu, Zhiheng Zheng, Jing Yi Wang, Di Zhou, Chen Gao, Fengli Xu, et al.
+    venue: iFuture
+    type: journal
+    url: https://doi.org/10.26599/IF.2026.9710004
+  - title: Quantifying racial inequality in transit access across New York City
+    authors: Yunke Zhang, Fengli Xu, Emily Talen, Marta C. González, Yong Li
+    venue: PNAS Nexus
+    type: journal
+    url: https://doi.org/10.1093/pnasnexus/pgag025
+  - title: Answer Probing-Guided Search for Diverse Solution Exploration of LLMs
+    authors: Yi Fang, Que Shen, Chengpeng Li, Boyi Deng, Wei Shi, Wenjie Wang, Fuli Feng, Fengli Xu, Dayiheng Liu
+    venue: EMNLP
+    type: conference
+    url: https://aclanthology.org/2026.emnlp-main.1383/
+  - title: Controllable LLM Reasoning via Sparse Autoencoder-Based Steering
+    authors: Yi Fang, Wenjie Wang, Mingfeng Xue, Boyi Deng, Fengli Xu, Dayiheng Liu, Fuli Feng
+    venue: ACL
+    type: conference
+    url: https://aclanthology.org/2026.acl-long.974/
+  - title: 'Diffuse Thinking: Exploring Diffusion Language Models as Efficient Thought Proposers for Reasoning'
+    authors: Chenyang Shao, Sijian Ren, Fengli Xu, Yong Li
+    venue: ACL
+    type: conference
+    url: https://aclanthology.org/2026.acl-long.1231/
+- year: 2025
+  papers:
+  - title: 'OmniScientist: Toward a Co-evolving Ecosystem of Human and AI Scientists'
+    authors: Chenyang Shao, Dehao Huang, Yu Li, Keyu Zhao, Weiquan Lin, Yining Zhang, Qingbin Zeng, Zhiyu Chen, Tianxing Li, Yifei Huang, Taozhong Wu, Xinyang Liu, Ruotong Zhao, Mengsheng Zhao, Jiaoyang Li, Xuhua Zhang, Yue Wang, Yuanyi Zhen, Fengli Xu, Yong Li, Tie-Yan Liu
+    venue: arXiv · 2511.16931
+    type: preprint
+    url: https://arxiv.org/abs/2511.16931
+    links:
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/OmniScientist-V2
+    - name: Papers
+      href: https://github.com/tsinghua-fib-lab/OmniScientist
+    anchor: omniscientist
+  - title: Understanding emergence in complex systems using abductive AI
+    authors: Jingtao Ding, Yu Zheng, Fengli Xu, Carlo Vittorio Cannistraci, Xiaowen Dong, Paolo Santi, Guido Caldarelli, Yizhou Sun, Qi R. Wang, Boleslaw K. Szymanski, Carlo Ratti, Trey Ideker, Jianxi Gao, Yong Li, Deliang Chen
+    venue: Nature Reviews Physics
+    type: journal
+    url: https://www.nature.com/articles/s42254-025-00895-5
+    anchor: complex
+  - title: Urban planning in the era of large language models
+    authors: Yu Zheng, Fengli Xu, Yuming Lin, Paolo Santi, Carlo Ratti, Qi R. Wang, Yong Li
+    venue: Nature Computational Science
+    type: journal
+    url: https://www.nature.com/articles/s43588-025-00846-1
+    anchor: urban25
+  - title: Using human mobility data to quantify experienced urban inequalities
+    authors: Fengli Xu, Qi Wang, Esteban Moro, Lin Chen, Arianna Salazar Miranda, Marta C. González, Michele Tizzoni, Chaoming Song, Carlo Ratti, Luis Bettencourt, Yong Li, James Evans
+    venue: Nature Human Behaviour
+    type: journal
+    url: https://www.nature.com/articles/s41562-024-02079-0
+    anchor: mob
+  - title: 'AI Urban Scientist: Multi-Agent Collaborative Automation for Urban Research'
+    authors: Tong Xia, Jiankun Zhang, Ruiwen You, Ao Xu, Linghao Zhang, Tengyao Tu, Jingzhi Wang, Jinghua Piao, Yunke Zhang, Fengli Xu, Yong Li
+    venue: arXiv · 2512.07849
+    type: preprint
+    url: https://arxiv.org/abs/2512.07849
+  - title: 'AgentRecBench: Benchmarking LLM Agent-based Personalized Recommender Systems'
+    authors: Yu Shang, Peijie Liu, Yuwei Yan, Zijing Wu, Leheng Sheng, Yuanqing Yu, Chumeng Jiang, An Zhang, Fengli Xu, Yu Wang, Min Zhang, Yong Li
+    venue: NeurIPS
+    type: conference
+    url: https://doi.org/10.52202/085713-5156
+    links:
+    - name: Dataset
+      href: https://huggingface.co/datasets/SGJQovo/AgentRecBench
+    - name: arXiv
+      href: https://arxiv.org/abs/2505.19623
+  - title: 'AgentSquare: Automatic LLM Agent Search in Modular Design Space'
+    authors: Yu Shang, Yu Li, Keyu Zhao, Likai Ma, Jiahe Liu, Fengli Xu, Yong Li
+    venue: ICLR
+    type: conference
+    url: https://proceedings.iclr.cc/paper_files/paper/2025/hash/0ae94013da7cd459402fd77874e09ee3-Abstract-Conference.html
+    links:
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/AgentSquare
+    - name: Project
+      href: https://tsinghua-fib-lab.github.io/AgentSquare_website/
+    - name: arXiv
+      href: https://arxiv.org/abs/2410.06153
+    - name: In Chinese
+      href: https://mp.weixin.qq.com/s/wQCTxRHRW4ZPK4qOFIKCSg
+  - title: 'Token Signature: Predicting Chain-of-Thought Gains with Token Decoding Feature in Large Language Models'
+    authors: Peijie Liu, Fengli Xu, Yong Li
+    venue: ICML
+    type: conference
+    url: https://icml.cc/virtual/2025/poster/45104
+    links:
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/Token_Signature
+  - title: 'Cyber Food Swamps: Investigating the Impacts of Online-to-Offline Food Delivery Platforms on Healthy Food Choices'
+    authors: Yunke Zhang, Yiran Fan, Peijie Liu, Fengli Xu, Yong Li
+    venue: ICWSM
+    type: conference
+    url: https://doi.org/10.1609/icwsm.v19i1.35932
+    links:
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/CyberFoodSwamp
+    - name: PDF
+      href: https://fi.ee.tsinghua.edu.cn/public/publications/146720e8-3b62-11f0-a15b-0242ac120004.pdf
+  - title: 'Division-of-Thoughts: Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents'
+    authors: Chenyang Shao, Xinyuan Hu, Yutang Lin, Fengli Xu
+    venue: WWW
+    type: conference
+    url: https://doi.org/10.1145/3696410.3714765
+    links:
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/DoT
+    - name: arXiv
+      href: https://arxiv.org/abs/2502.04392
+    - name: In Chinese
+      href: https://mp.weixin.qq.com/s/_DbDPBLlZRjCi1n6QLbrcg
+  - title: 'Toward large reasoning models: A survey of reinforced reasoning with large language models'
+    authors: Fengli Xu, Qianyue Hao, Chenyang Shao, Zefang Zong, et al.
+    venue: Patterns
+    type: journal
+    url: https://doi.org/10.1016/j.patter.2025.101370
+  - title: Understanding world or predicting future? A comprehensive survey of world models
+    authors: Jingtao Ding, Yunke Zhang, Yu Shang, Yuheng Zhang, Zefang Zong, Jie Feng, Yuan Yuan, Hongyuan Su, Nian Li, Nicholas Sukiennik, Fengli Xu, Yong Li
+    venue: ACM Computing Surveys
+    type: journal
+    url: https://doi.org/10.1145/3746449
+  - title: Polarization of public opinions on feminism in China
+    authors: Jinghua Piao, Fang Zhang, Tianpei Ren, Fengli Xu, et al.
+    venue: Humanities and Social Sciences Communications
+    type: journal
+    url: https://doi.org/10.1057/s41599-025-04635-z
+  - title: Model predicted human mobility explains COVID-19 transmission in urban space without behavioral data
+    authors: Zhenyu Han, Fengli Xu, Yong Li, Tao Jiang, James Evans
+    venue: Scientific Reports
+    type: journal
+    url: https://doi.org/10.1038/s41598-025-87363-3
+  - title: 'MetaCity: Data-driven sustainable development of complex cities'
+    authors: Yunke Zhang, Yuming Lin, Guanjie Zheng, Yu Liu, Nicholas Sukiennik, Fengli Xu, et al.
+    venue: The Innovation
+    type: journal
+    url: https://doi.org/10.1016/j.xinn.2024.100775
+  - title: 'AgentSociety Challenge: Designing LLM Agents for User Modeling and Recommendation on Web Platforms'
+    authors: Yuwei Yan, Yu Shang, Qingbin Zeng, Yu Li, Keyu Zhao, Zhiheng Zheng, Xuefei Ning, Tianji Wu, Shengen Yan, Yu Wang, Fengli Xu, Yong Li
+    venue: WWW Companion
+    type: conference
+    url: https://doi.org/10.1145/3701716.3719233
+- year: 2024
+  papers:
+  - title: Deep learning resilience inference for complex networked systems
+    authors: Chang Liu*, Fengli Xu*, Chen Gao, Zhaocheng Wang, Yong Li, and Jianxi Gao
+    venue: Nature Communications
+    type: journal
+    url: https://doi.org/10.1038/s41467-024-53303-4
+    anchor: resilience
+  - title: Estimating and modeling spontaneous mobility changes during the COVID-19 pandemic without stay-at-home orders
+    authors: Baining Zhao, Xuzhe Wang, Tianyu Zhang, Rongye Shi, Fengli Xu, et al.
+    venue: Humanities and Social Sciences Communications
+    type: journal
+    url: https://doi.org/10.1057/s41599-024-03068-4
+  - title: Demand-Driven Urban Facility Visit Prediction
+    authors: Yunke Zhang, Tong Li, Yuan Yuan, Fengli Xu, et al.
+    venue: TIST
+    type: journal
+    url: https://dl.acm.org/doi/full/10.1145/3625233
+  - title: Counterfactual mobility network embedding reveals prevalent accessibility gaps in U.S. cities
+    authors: Yunke Zhang*, Fengli Xu*, Lin Chen, et al.
+    venue: Humanities and Social Sciences Communications
+    type: journal
+    url: https://www.nature.com/articles/s41599-023-02570-5
+  - title: 'HLM-Cite: Hybrid Language Model Workflow for Text-based Scientific Citation Prediction'
+    authors: Qianyue Hao, Jingyang Fan, Fengli Xu, Jian Yuan, Yong Li
+    venue: NeurIPS
+    type: conference
+    url: https://arxiv.org/abs/2410.09112
+    links:
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/H-LM
+    - name: In Chinese
+      href: https://mp.weixin.qq.com/s/USIcqOLvQsC2yYqnPEtOcQ
+  - title: Large Language Model-driven Meta-structure Discovery in Heterogeneous Information Network
+    authors: Lin Chen, Fengli Xu†, Nian Li, Zhenyu Han, Meng Wang, Yong Li, Pan Hui
+    venue: KDD
+    type: conference
+    url: https://doi.org/10.1145/3637528.3671965
+    links:
+    - name: In Chinese
+      href: https://mp.weixin.qq.com/s/ltCf3I2O3-_KZhjWs7Vi9A
+  - title: 'Simulating Human Society with Large Language Model Agents: City, Social Media, and Economic System'
+    authors: Chen Gao, Fengli Xu, et al.
+    venue: The Web Conference
+    type: conference
+    url: https://doi.org/10.1145/3589335.3641253
+  - title: 'Large language models empowered agent-based modeling and simulation: A survey and perspectives'
+    authors: Chen Gao, Xiaochong Lan, Nian Li, Yuan Yuan, Jingtao Ding, Zhilun Zhou, Fengli Xu, Yong Li
+    venue: Humanities and Social Sciences Communications
+    type: journal
+    url: https://doi.org/10.1057/s41599-024-03611-3
+- year: 2023
+  papers:
+  - title: History-enhanced and Uncertainty-aware Trajectory Recovery via Attentive Neural Network
+    authors: Tong Xia, Yong Li, Yunhan Qi, Jie Feng, Fengli Xu, et al.
+    venue: TKDD
+    type: journal
+    url: https://dl.acm.org/doi/full/10.1145/3615660
+  - title: 'Getting Back on Track: Understanding COVID-19 Impact on Urban Mobility and Segregation with Location Service Data'
+    authors: Lin Chen, Fengli Xu†, P Hui, et al.
+    venue: ICWSM
+    type: conference
+    url: https://ojs.aaai.org/index.php/ICWSM/article/view/22132
+  - title: 'How enlightened self-interest guided global vaccine sharing benefits all: A modeling study'
+    authors: Zhenyu Han, Lin Chen, Qianyue Hao, Qiwei He, Katherine Budeski, Depeng Jin, Fengli Xu, Kun Tang, Yong Li
+    venue: Journal of Global Health
+    type: journal
+    url: https://doi.org/10.7189/jogh.13.06038
+- year: 2022
+  papers:
+  - title: Flat Teams Drive Scientific Innovation
+    authors: Fengli Xu, Lingfei Wu, James Evans
+    venue: PNAS
+    type: journal
+    url: https://www.pnas.org/doi/10.1073/pnas.2200927119
+    anchor: teams
+    links:
+    - name: PDF
+      href: /papers/2022_pnas_flat.pdf
+  - title: Strategic COVID-19 vaccine distribution can simultaneously elevate social utility and equity
+    authors: Lin Chen*, Fengli Xu*, Zhenyu Han, Kun Tang, Pan Hui, James Evans, Yong Li
+    venue: Nature Human Behaviour
+    type: journal
+    url: https://www.nature.com/articles/s41562-022-01429-0
+    links:
+    - name: PDF
+      href: /papers/2022_nhb_strategic.pdf
+  - title: Hierarchical Multi-agent Model for Reinforced Medical Resource Allocation with Imperfect Information
+    authors: Qianyue Hao, Fengli Xu†, Lin Chen, et al.
+    venue: TIST
+    type: journal
+    url: https://dl.acm.org/doi/full/10.1145/3552436
+  - title: Understanding the Influence of Social Hubs in Diffusion Processes Driven by Incentivized Friend Invitation
+    authors: Guozhen Zhang, Fengli Xu, Yuan Yuan, et al.
+    venue: TCSS
+    type: journal
+    url: https://ieeexplore.ieee.org/abstract/document/9810198
+  - title: 'Reinforcement Learning Enhances the Experts: Large-scale COVID-19 Vaccine Allocation with Multi-factor Contact Network'
+    authors: Q. Hao, W. Huang, Fengli Xu, et al.
+    venue: KDD
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3534678.3542679
+  - title: Causal Analysis on the Anchor Store Effect in a Location-based Social Network
+    authors: Anish K. Vallapuram, Young D. Kwon, Lik-Hang Lee, Fengli Xu, Pan Hui
+    venue: ASONAM
+    type: conference
+    url: https://doi.org/10.1109/ASONAM55673.2022.10068687
+- year: 2021
+  papers:
+  - title: Emergence of urban growth patterns from human mobility behavior
+    authors: Fengli Xu, Yong Li, Depeng Jin, Jianhua Lu, Chaoming Song
+    venue: Nature Computational Science
+    type: journal
+    url: https://www.nature.com/articles/s43588-021-00160-6
+    links:
+    - name: PDF
+      href: /papers/2021_ncs_emergence.pdf
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/Collective-Mobility-Model
+    anchor: growth
+  - title: Automorphic Equivalence-aware Graph Neural Network
+    authors: Fengli Xu, Quanming Yao, Pan Hui, Yong Li
+    venue: NeurIPS
+    type: conference
+    url: https://proceedings.neurips.cc/paper/2021/hash/7ffb4e0ece07869880d51662a2234143-Abstract.html
+    links:
+    - name: PDF
+      href: /papers/2021_automorphic.pdf
+    - name: Code
+      href: https://github.com/tsinghua-fib-lab/GRAPE
+  - title: 'Persuade to Click: Context-aware Persuasion Model for Online Textual Advertisement'
+    authors: Yuan Yuan, Fengli Xu, Hancheng Cao, et al.
+    venue: TKDE
+    type: journal
+    url: https://ieeexplore.ieee.org/abstract/document/9556599
+  - title: Quantifying the Causal Effect of Individual Mobility on Health Status in Urban Space
+    authors: Yunke Zhang, Fengli Xu†, Tong Xia, et al.
+    venue: UbiComp
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3494990
+  - title: Hierarchical Reinforcement Learning for Scarce Medical Resource Allocation with Imperfect Information
+    authors: Qianyue Hao, Fengli Xu†, Lin Chen, et al.
+    venue: KDD
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3447548.3467181
+  - title: Understanding the Invitation Acceptance in Agent-initiated Social E-commerce
+    authors: Fengli Xu, Guozhen Zhang, Yuan Yuan, et al.
+    venue: ICWSM
+    type: conference
+    url: https://ojs.aaai.org/index.php/ICWSM/article/view/18106
+  - title: 'Bringing Friends into the Loop of Recommender Systems: An Exploratory Study'
+    authors: Jinghua Piao, Guozhen Zhang, Fengli Xu, et al.
+    venue: CSCW
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3479583
+  - title: 'Learning from Home: A Mixed-Methods Analysis of Live Streaming Based Remote Education Experience in Chinese Colleges during the COVID-19 Pandemic'
+    authors: Zhilong Chen, Hancheng Cao, Yuting Deng, Xuan Gao, Jinghua Piao, Fengli Xu, et al.
+    venue: CHI
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3411764.3445428
+  - title: 'Who Will Survive and Revive Undergoing the Epidemic: Analyses about POI Visit Behavior in Wuhan via Check-in Records'
+    authors: Zhenyu Han, Haohan Fu, Fengli Xu, et al.
+    venue: UbiComp
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3463525
+  - title: Predicting Customer Value with Social Relationships via Motif-based Graph Attention Networks
+    authors: Jinghua Piao, Guozhen Zhang, Fengli Xu, et al.
+    venue: The Web Conference
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3442381.3449849
+  - title: Community Value Prediction in Social E-commerce
+    authors: Guozhen Zhang, Yong Li, Yuan Yuan, Fengli Xu, et al.
+    venue: The Web Conference
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3442381.3449793
+  - title: Passive Health Monitoring Using Large Scale Mobility Data
+    authors: Yunke Zhang, Fengli Xu†, Tong Li, et al.
+    venue: UbiComp
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3448078
+  - title: 'AttnMove: History Enhanced Trajectory Recovery via Attentional Network'
+    authors: Tong Xia, Yunhan Qi, Jie Feng, Fengli Xu, et al.
+    venue: AAAI
+    type: conference
+    url: https://ojs.aaai.org/index.php/AAAI/article/view/16577
+- year: 2020
+  papers:
+  - title: Understanding urban dynamics via state-sharing hidden markov model
+    authors: Tong Xia, Yong Li, Yue Yu, Fengli Xu, et al.
+    venue: TKDE
+    type: journal
+    url: https://ieeexplore.ieee.org/abstract/document/8964408
+  - title: Attentional Multi-graph Convolutional Network for Regional Economy Prediction with Open Migration Data
+    authors: Fengli Xu, Yong Li, Shusheng Xu
+    venue: KDD
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3394486.3403273
+  - title: 'SUME: Semantic-enhanced Urban Mobility Network Embedding for User Demographic Inference'
+    authors: Fengli Xu, Zongyu Lin, Tong Xia, et al.
+    venue: UbiComp
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3411807
+  - title: 'HealthWalks: Sensing Fine-grained Individual Health Condition via Mobility Data'
+    authors: Zongyu Lin, Shiqing Lyu, Hancheng Cao, Fengli Xu, et al.
+    venue: UbiComp
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3432229
+  - title: Genetic Meta-Structure Search for Recommendation on Heterogeneous Information Network
+    authors: Zhenyu Han, Fengli Xu, Jinghan Shi, et al.
+    venue: CIKM
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3340531.3412015
+  - title: 'Understanding the Role of Intermediaries in Online Social E-commerce: An Exploratory Study of Beidian'
+    authors: Zhilong Chen, Hancheng Cao, Fengli Xu, et al.
+    venue: CSCW
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3415185
+  - title: Will You Come Back/Check-in Again? Understanding Characteristics Leading to Urban Revisitation and Re-check-in
+    authors: Zhilong Chen, Hancheng Cao, Huangdong Wang, Fengli Xu, et al.
+    venue: UbiComp
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3411812
+  - title: Understanding the Urban Pandemic Spreading of COVID-19 with Real World Mobility Data
+    authors: Qianyue Hao, Lin Chen, Fengli Xu†, et al.
+    venue: KDD
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3394486.3412860
+  - title: Learning to Simulate Human Mobility
+    authors: Jie Feng, Zeyu Yang, Fengli Xu, et al.
+    venue: KDD
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3394486.3412862
+  - title: 'When Your Friends Become Sellers: An Empirical Study of Social Commerce Site Beidian'
+    authors: Hancheng Cao, Zhilong Chen, Fengli Xu, et al.
+    venue: ICWSM
+    type: conference
+    url: https://ojs.aaai.org/index.php/ICWSM/article/view/7281
+- year: 2019
+  papers:
+  - title: 'No More than What I Post: Preventing Linkage Attacks on Check-in Services'
+    authors: Fengli Xu, Yong Li, Zhen Tu, et al.
+    venue: TMC
+    type: journal
+    url: https://ieeexplore.ieee.org/abstract/document/8869862
+  - title: 'Connecting the Dots: User Privacy Is NOT Preserved in ID-removed Cellular Data'
+    authors: Fengli Xu, Zhen Tu, Yong Li
+    venue: TNSM
+    type: journal
+    url: https://ieeexplore.ieee.org/abstract/document/8755280
+  - title: 'Habit2vec: Trajectory Semantic Embedding for Living Pattern Recognition in Population'
+    authors: Hancheng Cao, Fengli Xu, Jane Sankaranarayanan, et al.
+    venue: TMC
+    type: journal
+    url: https://ieeexplore.ieee.org/abstract/document/8656580
+  - title: 'Walking without friends: Publishing anonymized trajectory dataset without leaking social relationships'
+    authors: Kai Zhao, Zhen Tu, Fengli Xu, et al.
+    venue: TNSM
+    type: journal
+    url: https://ieeexplore.ieee.org/abstract/document/8674537
+  - title: Relation-Aware Graph Convolutional Networks for Agent-Initiated Social E-Commerce Recommendation
+    authors: Fengli Xu, Jianxun Lian, Zhenyu Han, et al.
+    venue: CIKM
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3357384.3357924
+  - title: '“I Think You’ll Like It”: Modelling the Online Purchase Behavior in Social E-commerce'
+    authors: Fengli Xu, Zhenyu Han, Jinhua Piao, et al.
+    venue: CSCW
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3359167
+  - title: 'No More than What I Post: Preventing Linkage Attacks on Check-in Services'
+    authors: Fengli Xu, Zhen Tu, Hongjia Huang, et al.
+    venue: The Web Conference
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3308558.3313506
+  - title: Understanding Urban Dynamics via State-sharing Hidden Markov Model
+    authors: Tong Xia, Yue Yu, Fengli Xu, et al.
+    venue: The Web Conference
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3308558.3313453
+- year: 2018
+  papers:
+  - title: 'A New Privacy Breach: User Trajectory Recovery From Aggregated Mobility Data'
+    authors: Zhen Tu, Fengli Xu, Yong Li, et al.
+    venue: TON
+    type: journal
+    url: https://ieeexplore.ieee.org/abstract/document/8356232
+  - title: A Bimodal Model to Estimate Dynamic Metropolitan Population by Mobile Phone Data
+    authors: Jie Feng, Yong Li, Fengli Xu, et al.
+    venue: Sensors
+    type: journal
+    url: https://www.mdpi.com/1424-8220/18/10/3431
+  - title: Protecting Trajectory From Semantic Attack Considering k-Anonymity, l-Diversity, and t-Closeness
+    authors: Zhen Tu, Kai Zhao, Fengli Xu, et al.
+    venue: TNSM
+    type: journal
+    url: https://ieeexplore.ieee.org/abstract/document/8506438
+  - title: 'Revisitation in Urban Space vs. Online: A Comparison across POIs, Websites, and Smartphone Apps'
+    authors: Hancheng Cao, Zhilong Chen, Fengli Xu, et al.
+    venue: UbiComp
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3287034
+  - title: Detecting Popular Temporal Modes in Population-scale Unlabelled Trajectory Data
+    authors: Fengli Xu, Tong Xia, Hancheng Cao, et al.
+    venue: UbiComp
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3191778
+  - title: Understanding Motivations behind Inaccurate Check-ins
+    authors: Fengli Xu, Guozhen Zhang, Jiaxin Huang, et al.
+    venue: CSCW
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3274457
+  - title: Smartphone App Usage Prediction Using Points of Interest
+    authors: Donghan Yu, Yong Li, Fengli Xu, et al.
+    venue: UbiComp
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3161413
+- year: 2017
+  papers:
+  - title: 'Trajectory Recovery From Ash: User Privacy Is NOT Preserved in Aggregated Mobility Data'
+    authors: Fengli Xu, Zhen Tu, Yong Li, et al.
+    venue: WWW
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/3038912.3052620
+  - title: 'Beyond k-anonymity: protect your trajectory from semantic attack'
+    authors: Zhen Tu, Kai Zhao, Fengli Xu, et al.
+    venue: SECON
+    type: conference
+    url: https://ieeexplore.ieee.org/abstract/document/7964921
+  - title: On the Understanding of Interdependency of Mobile App Usage
+    authors: Jiaxin Huang, Fengli Xu, Yujun Lin, et al.
+    venue: MASS
+    type: conference
+    url: https://ieeexplore.ieee.org/abstract/document/8108781
+- year: 2016
+  papers:
+  - title: Understanding Mobile Traffic Patterns of Large Scale Cellular Towers in Urban Environment
+    authors: Fengli Xu, Yong Li, Huandong Wang, et al.
+    venue: TON
+    type: journal
+    url: https://ieeexplore.ieee.org/abstract/document/7762185
+  - title: 'Mobile Cellular Big Data: Link Cyberspace and the Physical World with Social Ecology'
+    authors: Fengli Xu, Yong Li, Min Chen, et al.
+    venue: IEEE Network
+    type: journal
+    url: https://ieeexplore.ieee.org/abstract/document/7474338
+  - title: 'Big Data Driven Mobile Traffic Understanding and Forecasting: A Time Series Approach'
+    authors: Fengli Xu, Yujun Lin, Jiaxin Huang, et al.
+    venue: TSC
+    type: journal
+    url: https://ieeexplore.ieee.org/abstract/document/7542585
+  - title: Trace-driven analysis for location-dependent pricing in mobile cellular networks
+    authors: Yong Li, Fengli Xu
+    venue: IEEE Network
+    type: journal
+    url: https://ieeexplore.ieee.org/abstract/document/7437023
+  - title: Context-aware Real-time Population Estimation for Metropolis
+    authors: Fengli Xu, Jie Feng, Pengyu Zhang, et al.
+    venue: UbiComp
+    type: conference
+    url: https://dl.acm.org/doi/abs/10.1145/2971648.2971673
+  - title: Mobile Traffic Data Decomposition for Understanding Human Urban Activities
+    authors: Mingyang Zhang, Fengli Xu, Yong Li
+    venue: MASS
+    type: conference
+    url: https://ieeexplore.ieee.org/abstract/document/7815006

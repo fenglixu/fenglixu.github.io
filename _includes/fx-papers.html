@@ -1,0 +1,65 @@
+<div class="page-heading">
+<h1>Publications</h1>
+<div class="refs"><a href="{{ scholar | escape }}">Google Scholar</a><a href="https://dblp.org/pid/169/8818.html">DBLP</a></div>
+</div>
+<section class="featured" aria-labelledby="featured">
+ <div class="heading">
+  <h2 id="featured">Featured</h2>
+  <a href="#all" class="forward">Browse all papers<svg aria-hidden="true"><use href="#right"/></svg></a>
+ </div>
+ <ul class="highlights">
+ {% for pick in site.data.fx_featured %}
+   {% for group in site.data.fx_papers %}
+     {% assign choices = group.papers | where: "anchor", pick.key %}
+     {% for paper in choices %}
+       {% if paper.type == "journal" %}
+       <li>
+        <a class="highlight" href="{{ paper.url | escape }}">
+         <div class="journal"><span>{{ paper.venue | escape }}</span><small>{{ group.year }} · {{ pick.citation }}</small></div>
+         <div class="study">
+          <h3>{{ paper.title | escape }}</h3>
+          {% assign names = paper.authors | split: ", " %}
+          <div class="authors">{% if names.size > 5 %}{{ names | slice: 0, 3 | join: ", " | escape | replace: 'Fengli Xu', '<b>Fengli Xu</b>' }}, et al.{% else %}{{ paper.authors | escape | replace: 'Fengli Xu', '<b>Fengli Xu</b>' }}{% endif %}</div>
+         </div>
+         <svg aria-hidden="true"><use href="#out"/></svg>
+        </a>
+       </li>
+       {% endif %}
+     {% endfor %}
+   {% endfor %}
+ {% endfor %}
+ </ul>
+ <p class="note">* Equal contribution &nbsp; · &nbsp; † Corresponding author</p>
+</section>
+<section class="catalog" aria-labelledby="all">
+<h2 id="all" tabindex="-1">All publications</h2>
+<form class="finder" hidden role="search">
+ <label class="query"><svg aria-hidden="true"><use href="#search"/></svg><input type="search" id="query" placeholder="Search titles, authors, projects or venues" aria-label="Search publications"></label>
+ <select id="kind" aria-label="Publication type">
+ <option value="">All types</option>
+ <option value="journal">Journals</option>
+ <option value="conference">Conferences</option>
+ <option value="preprint">Preprints</option>
+ </select>
+ <select id="year" aria-label="Publication year">
+ <option value="">All years</option>
+ {% for group in site.data.fx_papers %}<option>{{ group.year }}</option>{% endfor %}
+ </select>
+ <button type="reset">Reset</button>
+</form>
+<div class="note matches" role="status" aria-live="polite"></div>
+{% for group in site.data.fx_papers %}
+<section class="year" data-year="{{ group.year }}">
+  <h3 class="year-label">{{ group.year }}</h3><div>
+  {% for paper in group.papers %}
+  <article data-kind="{{ paper.type }}"{% if paper.anchor %} id="{{ paper.anchor }}"{% endif %}>
+    <h4><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h4>
+    <div class="authors">{{ paper.authors | escape | replace: 'Fengli Xu', '<b>Fengli Xu</b>' }}</div>
+    <div class="venue"><b>{% if paper.type == 'preprint' %}Preprint · {% endif %}{{ paper.venue | escape }}</b>
+    {% for link in paper.links %}<a href="{{ link.href | escape }}">{{ link.name | escape }}</a>{% endfor %}</div>
+  </article>
+  {% endfor %}
+  </div>
+</section>
+{% endfor %}
+</section>

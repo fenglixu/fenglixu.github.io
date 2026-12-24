@@ -1,0 +1,21 @@
+- date: '2026-12'
+  en: Dec 2026
+  text: 'We updated the <a href="https://arxiv.org/abs/2604.05550">AutoSOTA preprint</a> with experiments on 100 ICML papers and research tasks spanning six disciplines. <a href="https://github.com/tsinghua-fib-lab/AutoSOTA">Code and experiments</a>'
+- date: '2026-12'
+  en: Dec 2026
+  text: 'I spoke in <a href="https://www.sigs.tsinghua.edu.cn/2026/1208/c7687a295211/page.htm">Shenzhen</a> about how research agents can identify worthwhile scientific questions and design experiments to investigate them.'
+- date: '2026-10'
+  en: Oct 2026
+  text: 'Our <a href="https://www.nature.com/articles/s41562-026-02539-9"><i>Nature Human Behaviour</i> review</a> examines four roles for language models in social science, from research subjects to evaluators.'
+- date: '2026-10'
+  en: Oct 2026
+  text: 'At EMNLP, we introduced <a href="https://aclanthology.org/2026.emnlp-main.688/">Ideation Arena</a>. Researchers compared pairs of AI-generated ideas based on the same set of papers.'
+- date: '2026-07'
+  en: Jul 2026
+  text: 'Our ICML papers cover <a href="https://proceedings.mlr.press/v306/shao26h.html">literature search</a>, <a href="https://proceedings.mlr.press/v306/zhao26e.html">review quality</a>, <a href="https://proceedings.mlr.press/v306/li26cb.html">experiment design</a>, and <a href="https://proceedings.mlr.press/v306/shao26f.html">editable scientific figures</a>.'
+- date: '2026-01'
+  en: Jan 2026
+  text: 'Our <a href="https://www.nature.com/articles/s41586-025-09922-y"><i>Nature</i> study</a> of 41.3 million papers examines how the adoption of AI tools relates to the breadth of scientific inquiry. <a href="https://www.ee.tsinghua.edu.cn/info/1076/5010.htm">Tsinghua coverage</a>'
+- date: '2025-11'
+  en: Nov 2025
+  text: 'We shared the <a href="https://arxiv.org/abs/2511.16931">OmniScientist preprint</a>, a proposal for collaboration between researchers and AI agents from literature review through peer review.'

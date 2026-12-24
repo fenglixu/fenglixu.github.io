@@ -1,0 +1,11 @@
+# Ordered references to journal articles in fx_papers.yml.
+- key: nat
+  citation: 649, 1237–1243
+- key: mob
+  citation: 9, 654–664
+- key: resilience
+  citation: 15, 9203
+- key: teams
+  citation: 119, e2200927119
+- key: growth
+  citation: 1, 791–800
